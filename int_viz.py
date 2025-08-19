@@ -60,7 +60,7 @@ def home(request):
         for i in sorted(df_long["Week"].unique())
     )
 
-    # Category multi-select
+    #Category multi-select
     category_options = "".join(
         f'<option value="{c}" {"selected" if c in categories else ""}>{c}</option>'
         for c in all_categories
